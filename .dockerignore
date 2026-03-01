@@ -1,0 +1,8 @@
+# Binaries
+app
+
+# Modules
+/vendor
+
+# IDE files
+.git
